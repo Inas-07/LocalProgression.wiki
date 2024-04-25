@@ -1,3 +1,4 @@
+## Template
 ```
 {
   "Configs": [
@@ -15,5 +16,28 @@
       ]
     }
   ]
+}
+```
+
+## [Optional] Title text localization:
+
+Add the following DB to your `TextDataBlock` and assign a unique `persistentID` to it. Please do not modify `"name"` of the DB.
+
+```
+{
+    "SkipLocalization": false,
+    "MachineTranslation": false,
+    "English": "<color=orange>OMNIPOTENT</color>", 
+    "Chinese_Simplified": {
+        "Translation": "<color=orange>全能</color>",
+        "ShouldTranslate": false
+    },
+    "Description": "",
+    "CharacterMetaData": 5,
+    "ExportVersion": 1,
+    "ImportVersion": 1,
+    "name": "InGame.ExpeditionSuccessPage.AllClearWithNoBoosterUsed",
+    "internalEnabled": true,
+    "persistentID": 0
 }
 ```
