@@ -1,4 +1,6 @@
-## Template
+The config file will be generated in `\plugins\YOUR_RUNDOWN\Custom\LocalProgression`, with file name being `ProgressionConfig.json`
+
+## Config file structure
 ```
 {
   "Configs": [
