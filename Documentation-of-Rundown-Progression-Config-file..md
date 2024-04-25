@@ -10,7 +10,7 @@
           "Tier": 0,             // expedition indexer
           "ExpeditionIndex": 0,
 
-          "EnableNoBoosterUsedProgression": false
+          "EnableNoBoosterUsedProgression": false // enable NoBoosterClearance for this expedition
         }
       ]
     }
